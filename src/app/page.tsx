@@ -9,7 +9,7 @@ export default async function Home() {
 			<h1 className="text-3xl font-bold">🌐 Local → Internet Demo</h1>
 			<p className="text-gray-600">
 				Svar från API:{" "}
-				<span className="font-mono text-black">
+				<span className="font-mono text-orange">
 					{"Svar vi skulle vilja hämta från API:et"}
 				</span>
 			</p>
