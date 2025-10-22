@@ -2,6 +2,8 @@ export default async function Home() {
 	/* const res = await fetch("http://localhost:3000/api/hello");
 	const data = await res.json(); */
 
+	console.log("Env key:", process.env.NEXT_PUBLIC_GREETING);
+
 	return (
 		<main className="flex flex-col items-center justify-center min-h-screen text-center gap-6">
 			<h1 className="text-3xl font-bold">🌐 Local → Internet Demo</h1>
