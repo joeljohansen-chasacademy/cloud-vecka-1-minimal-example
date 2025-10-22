@@ -1,6 +1,6 @@
 export default async function Home() {
-	/* const res = await fetch("http://localhost:3000/api/hello");
-	const data = await res.json(); */
+	const res = await fetch("http://localhost:3000/api/hello");
+	const data = await res.json();
 
 	console.log("Env key:", process.env.NEXT_PUBLIC_GREETING);
 
@@ -10,7 +10,7 @@ export default async function Home() {
 			<p className="text-gray-600">
 				Svar från API:{" "}
 				<span className="font-mono text-orange">
-					{"Svar vi skulle vilja hämta från API:et"}
+					{"DETTA ÄR VÅR PREVIEW BRANCH NU"}
 				</span>
 			</p>
 			<p className="text-sm text-gray-500">
